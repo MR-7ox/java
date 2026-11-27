@@ -1,0 +1,9 @@
+# Compiled Java files
+*.class
+
+# Build output
+out/
+target/
+
+# VS Code settings (optional)
+.vscode/s
